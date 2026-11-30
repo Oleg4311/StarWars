@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React from 'react'
 import styles from "./DataList.module.css";
 
 export default function DataList({filter, setFilter}) {
