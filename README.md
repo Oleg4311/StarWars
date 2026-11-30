@@ -35,10 +35,10 @@ npm run build                      # сборка в build/
 - GitHub Pages этого репозитория показывает только README: собранное приложение там не опубликовано.
 - Create React App больше не развивается, зависимости не обновлялись.
 
-## Доработки (2026, с помощью Claude Code)
+## Доработки (2026)
 
 Убраны ссылки на перехваченный и недоступные хосты картинок, добавлена обработка ошибочного ответа API (раньше мелькала страница 404 до загрузки), исправлено предупреждение React в модальном окне, удалены неиспользуемые файлы, добавлены тесты и CI. Состояние до доработок отмечено тегом `original`.
 
 ## English
 
-A 2023 learning project: a Star Wars character catalogue built with React and Redux on top of the public SWAPI. It has pagination, an eye-colour filter (current page only) and a details modal. Run `npm ci && npm start`. Character portraits were removed because the original image host now redirects to an unrelated domain. GitHub Pages renders this README only; the app is not deployed. Post-2023 fixes, tests and CI were made with Claude Code.
+A 2023 learning project: a Star Wars character catalogue built with React and Redux on top of the public SWAPI. It has pagination, an eye-colour filter (current page only) and a details modal. Run `npm ci && npm start`. Character portraits were removed because the original image host now redirects to an unrelated domain. GitHub Pages renders this README only; the app is not deployed. Post-2023 fixes, tests and CI were made later.
