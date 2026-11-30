@@ -22,7 +22,7 @@ export default function Units() {
 
   useEffect(() => {
     dispatch(initUnitsAC(activePage));
-  }, [activePage]);
+  }, [activePage, dispatch]);
 
   return (
     <>
@@ -38,7 +38,7 @@ export default function Units() {
         </>
       )}
 
-      {!loader && !units.length && <Error />}
+      {!loader && unitsData?.error && <Error />}
       <Backdrop open={loader}>
         <Box
           sx={{

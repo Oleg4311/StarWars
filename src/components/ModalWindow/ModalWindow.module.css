@@ -43,6 +43,14 @@
     top: 16.77px;
     position: absolute;
     bottom: 6.11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 120px;
+    font-weight: 700;
+    color: #07D6F2;
+    background: #17002F;
+    border-radius: 16px;
 }
 
 .genderM, .genderF, .genderH{
