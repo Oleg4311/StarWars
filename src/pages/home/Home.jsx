@@ -15,7 +15,6 @@ export default function Home() {
             <Link to="/units">
                 <Button className={styles.btn} variant="warning" size="lg"><div className={styles.thirdText}>See more...</div></Button>
             </Link>
-            <img className={styles.img} src={'https://imgpng.ru/d/starwars_PNG27.png'} alt="img" />
         </div>
     );
 }
