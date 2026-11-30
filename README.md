@@ -1,70 +1,44 @@
-# Getting Started with Create React App
+# Star Wars: каталог персонажей
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Учебный фронтенд-проект, март 2023 (по датам коммитов): список персонажей вселенной Star Wars из открытого API [SWAPI](https://swapi.dev/). Автор: Олег ([Oleg4311](https://github.com/Oleg4311)), full-stack разработчик.
 
-## Available Scripts
+## Что умеет
 
-In the project directory, you can run:
+- главная страница и переход к списку персонажей;
+- карточки по 10 на странице с постраничной навигацией;
+- фильтр по цвету глаз;
+- окно с подробностями о персонаже;
+- индикатор загрузки и страница ошибки, если API не ответил.
 
-### `npm start`
+## Стек
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+React 18, Redux Toolkit (store) с самописными редьюсерами и thunk, React Router 6, React-Bootstrap, MUI, CSS Modules, Create React App; тесты: Jest, React Testing Library.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Запуск
 
-### `npm test`
+Нужен Node.js 18 или новее.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm ci
+npm start                          # http://localhost:3000
+npm test -- --watchAll=false       # тесты
+npm run build                      # сборка в build/
+```
 
-### `npm run build`
+## Ограничения
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Данные берутся из стороннего сервиса `swapi.dev`; без него список не откроется.
+- Фильтр действует только на текущую страницу, а не на весь каталог.
+- Портретов персонажей нет: прежний сайт с картинками теперь перенаправляет на посторонний домен, поэтому вместо фото показываются инициалы. Иллюстрация на главной тоже убрана (её хостинг не отвечает).
+- Вёрстка с абсолютным позиционированием рассчитана на широкий экран, на телефоне элементы съезжают.
+- Адреса `/units` и `/error` работают на сервере разработки; для статического хостинга нужен fallback на `index.html`.
+- GitHub Pages этого репозитория показывает только README: собранное приложение там не опубликовано.
+- Create React App больше не развивается, зависимости не обновлялись.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Доработки (2026, с помощью Claude Code)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Убраны ссылки на перехваченный и недоступные хосты картинок, добавлена обработка ошибочного ответа API (раньше мелькала страница 404 до загрузки), исправлено предупреждение React в модальном окне, удалены неиспользуемые файлы, добавлены тесты и CI. Состояние до доработок отмечено тегом `original`.
 
-### `npm run eject`
+## English
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+A 2023 learning project: a Star Wars character catalogue built with React and Redux on top of the public SWAPI. It has pagination, an eye-colour filter (current page only) and a details modal. Run `npm ci && npm start`. Character portraits were removed because the original image host now redirects to an unrelated domain. GitHub Pages renders this README only; the app is not deployed. Post-2023 fixes, tests and CI were made with Claude Code.

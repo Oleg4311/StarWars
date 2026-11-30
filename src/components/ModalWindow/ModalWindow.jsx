@@ -2,12 +2,16 @@ import React from 'react'
 import Modal from 'react-bootstrap/Modal';
 import styles from "./ModalWindow.module.css";
 
+const getInitials = (name = '') =>
+  name.split(/[\s-]+/).filter(Boolean).slice(0, 2).map((word) => word[0].toUpperCase()).join('');
+
 export default function ModalWindow(props) {
+    const {modalShow, ...modalProps} = props;
     
     
         return (
           <Modal
-            {...props}
+            {...modalProps}
             size="lg"
             aria-labelledby="contained-modal-title-vcenter"
             centered
@@ -15,7 +19,7 @@ export default function ModalWindow(props) {
           >
             <Modal.Header className={styles.modalHeader} closeButton/>
             <Modal.Body className={styles.modalBody}>
-                <img className={styles.img} src={`https://starwars-visualguide.com/assets/img/characters/${props.modalShow.imgId}.jpg`} alt="img" />
+                <div className={styles.img} aria-hidden="true">{getInitials(props.modalShow.name)}</div>
                 <div className={props.modalShow.gender === 'male' ? styles.genderM : styles.genderN}>{props.modalShow.gender}</div>
                 <div className={props.modalShow.gender === 'female' ? styles.genderF : styles.genderN}>{props.modalShow.gender}</div>
                 <div className={props.modalShow.gender === 'hermaphrodite' ? styles.genderH : styles.genderN}>{props.modalShow.gender}</div>

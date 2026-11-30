@@ -10,8 +10,8 @@ export default function Menu() {
       <Container>
         <img
           className={styles.img}
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Star_Wars_Logo.svg/1024px-Star_Wars_Logo.svg.png"
-          alt="photo"
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Star_Wars_Logo.svg/960px-Star_Wars_Logo.svg.png"
+          alt="Star Wars"
         />
         <Nav className="me-auto">
           <div className={styles.firstLink}>

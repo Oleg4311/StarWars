@@ -9,7 +9,7 @@ export default function Error() {
       <div className={styles.errText}>404</div>
       <img
         className={styles.img}
-        src={"https://upload.wikimedia.org/wikipedia/en/thumb/e/ee/DeathStar2.jpg/220px-DeathStar2.jpg"}
+        src={"https://upload.wikimedia.org/wikipedia/en/thumb/e/ee/DeathStar2.jpg/250px-DeathStar2.jpg"}
         alt="img"
       />
       <Link to="/">
