@@ -12,7 +12,7 @@
 
 ## Стек
 
-React 18, Redux Toolkit (store) с самописными редьюсерами и thunk, React Router 6, React-Bootstrap, MUI, CSS Modules, Create React App; тесты: Jest, React Testing Library.
+React 18, Redux Toolkit (store) с самописными редьюсерами и thunk, React Router 7, React-Bootstrap, MUI, CSS Modules, Vite; тесты: Vitest, React Testing Library.
 
 ## Запуск
 
@@ -21,7 +21,7 @@ React 18, Redux Toolkit (store) с самописными редьюсерами
 ```bash
 npm ci
 npm start                          # http://localhost:3000
-npm test -- --watchAll=false       # тесты
+npm test       # тесты
 npm run build                      # сборка в build/
 ```
 
@@ -33,7 +33,6 @@ npm run build                      # сборка в build/
 - Вёрстка с абсолютным позиционированием рассчитана на широкий экран, на телефоне элементы съезжают.
 - Адреса `/units` и `/error` работают на сервере разработки; для статического хостинга нужен fallback на `index.html`.
 - GitHub Pages этого репозитория показывает только README: собранное приложение там не опубликовано.
-- Create React App больше не развивается, зависимости не обновлялись.
 
 ## Доработки (2026)
 
