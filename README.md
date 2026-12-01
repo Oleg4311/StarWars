@@ -1,5 +1,7 @@
 # Star Wars: каталог персонажей
 
+**Открыть приложение:** https://oleg4311.github.io/star-wars-catalog/
+
 Учебный фронтенд-проект, март 2023 (по датам коммитов): список персонажей вселенной Star Wars из открытого API [SWAPI](https://swapi.dev/). Автор: Олег ([Oleg4311](https://github.com/Oleg4311)), full-stack разработчик.
 
 ## Что умеет
@@ -31,8 +33,6 @@ npm run build                      # сборка в build/
 - Фильтр действует только на текущую страницу, а не на весь каталог.
 - Портретов персонажей нет: прежний сайт с картинками теперь перенаправляет на посторонний домен, поэтому вместо фото показываются инициалы. Иллюстрация на главной тоже убрана (её хостинг не отвечает).
 - Вёрстка с абсолютным позиционированием рассчитана на широкий экран, на телефоне элементы съезжают.
-- Адреса `/units` и `/error` работают на сервере разработки; для статического хостинга нужен fallback на `index.html`.
-- GitHub Pages этого репозитория показывает только README: собранное приложение там не опубликовано.
 
 ## Доработки (2026)
 
@@ -40,4 +40,4 @@ npm run build                      # сборка в build/
 
 ## English
 
-A 2023 learning project: a Star Wars character catalogue built with React and Redux on top of the public SWAPI. It has pagination, an eye-colour filter (current page only) and a details modal. Run `npm ci && npm start`. Character portraits were removed because the original image host now redirects to an unrelated domain. GitHub Pages renders this README only; the app is not deployed. Post-2023 fixes, tests and CI were made later.
+A 2023 learning project: a Star Wars character catalogue built with React and Redux on top of the public SWAPI. It has pagination, an eye-colour filter (current page only) and a details modal. Run `npm ci && npm start`. Character portraits were removed because the original image host now redirects to an unrelated domain. The app is published on GitHub Pages. Post-2023 fixes, tests and CI were made later.
