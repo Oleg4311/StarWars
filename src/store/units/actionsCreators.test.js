@@ -4,12 +4,12 @@ import store from '../store';
 // Ответы SWAPI здесь подменены: тесты не обращаются к сети.
 afterEach(() => {
     delete global.fetch;
-    jest.restoreAllMocks();
+    vi.restoreAllMocks();
 });
 
 test('запрашивает нужную страницу и сохраняет ответ', async () => {
     const payload = {count: 1, results: [{name: 'Luke Skywalker'}]};
-    global.fetch = jest.fn().mockResolvedValue({ok: true, json: async () => payload});
+    global.fetch = vi.fn().mockResolvedValue({ok: true, json: async () => payload});
 
     await store.dispatch(initUnitsAC(3));
 
@@ -18,8 +18,8 @@ test('запрашивает нужную страницу и сохраняет
 });
 
 test('при ошибочном ответе сохраняет признак ошибки и выключает загрузку', async () => {
-    jest.spyOn(console, 'log').mockImplementation(() => {});
-    global.fetch = jest.fn().mockResolvedValue({ok: false, status: 500, json: async () => ({})});
+    vi.spyOn(console, 'log').mockImplementation(() => {});
+    global.fetch = vi.fn().mockResolvedValue({ok: false, status: 500, json: async () => ({})});
 
     await store.dispatch(initUnitsAC(1));
 
